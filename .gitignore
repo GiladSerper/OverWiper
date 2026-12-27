@@ -1,0 +1,37 @@
+# Build & Gradle outputs
+.gradle/
+.kotlin/
+/build/
+app/build/
+.build-outputs/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+
+# IDE & OS files
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local config, secrets & signing keys
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.keystore.base64
+debug.keystore
+debug.keystore.base64
+google-services.json
+
+# Platform workspace metadata (not part of open-source repo)
+metadata.json

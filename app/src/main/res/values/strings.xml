@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OverWiper</string>
+    <string name="subtitle_security">Unallocated Flash Storage Saturation</string>
+    <string name="start_overwrite">Start Full Overwrite</string>
+    <string name="cancel_operation">Cancel &amp; Stop</string>
+    <string name="clean_up_free_space">Purge &amp; Free Space</string>
+    <string name="keep_files_for_reset">Keep Files for Factory Reset</string>
+</resources>
